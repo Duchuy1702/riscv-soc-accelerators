@@ -1,0 +1,85 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'cpu_core' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : qor
+Design : cpu_core
+Version: L-2016.03-SP1
+Date   : Wed Nov 11 00:09:11 2026
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:              61.00
+  Critical Path Length:          5.67
+  Critical Path Slack:           4.20
+  Critical Path Clk Period:     10.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:         -0.00
+  Total Hold Violation:         -0.02
+  No. of Hold Violations:       39.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:        305
+  Hierarchical Port Count:       7241
+  Leaf Cell Count:              16677
+  Buf/Inv Cell Count:            2523
+  Buf Cell Count:                 705
+  Inv Cell Count:                1818
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:     13065
+  Sequential Cell Count:         3612
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    15426.404318
+  Noncombinational Area: 19220.096620
+  Buf/Inv Area:           1529.765994
+  Total Buffer Area:           562.59
+  Total Inverter Area:         967.18
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:             34646.500938
+  Design Area:           34646.500938
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:         19307
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: localhost.localdomain
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    1.74
+  Logic Optimization:                  2.74
+  Mapping Optimization:               14.26
+  -----------------------------------------
+  Overall Compile Time:               47.49
+  Overall Compile Wall Clock Time:    50.34
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.02  Number of Violating Paths: 39
+
+  --------------------------------------------------------------------
+
+
+1

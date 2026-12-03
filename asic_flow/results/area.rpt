@@ -1,0 +1,348 @@
+ 
+****************************************
+Report : area
+Design : cpu_core
+Version: L-2016.03-SP1
+Date   : Wed Nov 11 00:09:11 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary_typ (File: /home/hoangtrang/Desktop/icc_lab/logical_lib/NangateOpenCellLibrary_typical.db)
+
+Number of ports:                         7626
+Number of nets:                         25470
+Number of cells:                        17092
+Number of combinational cells:          13063
+Number of sequential cells:              3724
+Number of macros/black boxes:               0
+Number of buf/inv:                       2523
+Number of references:                      30
+
+Combinational area:              15426.404318
+Buf/Inv area:                     1529.765994
+Noncombinational area:           19220.096620
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 34646.500938
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  -------------------
+cpu_core                          34646.5009    100.0     38.8360      0.0000  0.0000  cpu_core
+A0                                  129.2760      0.4      0.0000      0.0000  0.0000  adder_32bit_2
+A0/A1                                 2.6600      0.0      2.6600      0.0000  0.0000  full_adder_94
+A0/A10                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_85
+A0/A11                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_84
+A0/A12                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_83
+A0/A13                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_82
+A0/A14                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_81
+A0/A15                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_80
+A0/A16                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_79
+A0/A17                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_78
+A0/A18                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_77
+A0/A19                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_76
+A0/A2                                 4.2560      0.0      4.2560      0.0000  0.0000  full_adder_93
+A0/A20                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_75
+A0/A21                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_74
+A0/A22                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_73
+A0/A23                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_72
+A0/A24                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_71
+A0/A25                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_70
+A0/A26                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_69
+A0/A27                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_68
+A0/A28                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_67
+A0/A29                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_66
+A0/A3                                 4.2560      0.0      4.2560      0.0000  0.0000  full_adder_92
+A0/A30                                4.2560      0.0      4.2560      0.0000  0.0000  full_adder_65
+A0/A31                                3.1920      0.0      3.1920      0.0000  0.0000  full_adder_64
+A0/A4                                 4.2560      0.0      4.2560      0.0000  0.0000  full_adder_91
+A0/A5                                 4.2560      0.0      4.2560      0.0000  0.0000  full_adder_90
+A0/A6                                 4.2560      0.0      4.2560      0.0000  0.0000  full_adder_89
+A0/A7                                 4.2560      0.0      4.2560      0.0000  0.0000  full_adder_88
+A0/A8                                 4.2560      0.0      4.2560      0.0000  0.0000  full_adder_87
+A0/A9                                 4.2560      0.0      4.2560      0.0000  0.0000  full_adder_86
+D1                                  684.1520      2.0    184.0720    500.0800  0.0000  DFF_IF_ID
+D2                                 1276.0020      3.7    227.9620   1048.0400  0.0000  DFF_ID_EX
+D3                                  766.8780      2.2      6.1180    760.7600  0.0000  DFF_EX_M
+D4                                  574.0280      1.7      4.7880    569.2400  0.0000  DFF_M_WB
+alu_dut                            1920.7860      5.5    249.7740      0.0000  0.0000  alu
+alu_dut/A0                          133.5320      0.4      0.0000      0.0000  0.0000  adder_32bit_0
+alu_dut/A0/A0                         2.6600      0.0      2.6600      0.0000  0.0000  full_adder_31
+alu_dut/A0/A1                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_30
+alu_dut/A0/A10                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_21
+alu_dut/A0/A11                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_20
+alu_dut/A0/A12                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_19
+alu_dut/A0/A13                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_18
+alu_dut/A0/A14                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_17
+alu_dut/A0/A15                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_16
+alu_dut/A0/A16                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_15
+alu_dut/A0/A17                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_14
+alu_dut/A0/A18                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_13
+alu_dut/A0/A19                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_12
+alu_dut/A0/A2                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_29
+alu_dut/A0/A20                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_11
+alu_dut/A0/A21                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_10
+alu_dut/A0/A22                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_9
+alu_dut/A0/A23                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_8
+alu_dut/A0/A24                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_7
+alu_dut/A0/A25                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_6
+alu_dut/A0/A26                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_5
+alu_dut/A0/A27                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_4
+alu_dut/A0/A28                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_3
+alu_dut/A0/A29                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_2
+alu_dut/A0/A3                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_28
+alu_dut/A0/A30                        4.2560      0.0      4.2560      0.0000  0.0000  full_adder_1
+alu_dut/A0/A31                        3.1920      0.0      3.1920      0.0000  0.0000  full_adder_0
+alu_dut/A0/A4                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_27
+alu_dut/A0/A5                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_26
+alu_dut/A0/A6                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_25
+alu_dut/A0/A7                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_24
+alu_dut/A0/A8                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_23
+alu_dut/A0/A9                         4.2560      0.0      4.2560      0.0000  0.0000  full_adder_22
+alu_dut/A1                           34.0480      0.1     34.0480      0.0000  0.0000  and_32bit
+alu_dut/O0                           34.0480      0.1     34.0480      0.0000  0.0000  or_32bit
+alu_dut/S0                          165.7180      0.5      0.0000      0.0000  0.0000  subtractor_32bit_4
+alu_dut/S0/S0                         2.9260      0.0      2.9260      0.0000  0.0000  full_subtractor_159
+alu_dut/S0/S1                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_158
+alu_dut/S0/S10                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_149
+alu_dut/S0/S11                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_148
+alu_dut/S0/S12                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_147
+alu_dut/S0/S13                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_146
+alu_dut/S0/S14                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_145
+alu_dut/S0/S15                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_144
+alu_dut/S0/S16                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_143
+alu_dut/S0/S17                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_142
+alu_dut/S0/S18                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_141
+alu_dut/S0/S19                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_140
+alu_dut/S0/S2                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_157
+alu_dut/S0/S20                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_139
+alu_dut/S0/S21                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_138
+alu_dut/S0/S22                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_137
+alu_dut/S0/S23                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_136
+alu_dut/S0/S24                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_135
+alu_dut/S0/S25                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_134
+alu_dut/S0/S26                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_133
+alu_dut/S0/S27                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_132
+alu_dut/S0/S28                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_131
+alu_dut/S0/S29                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_130
+alu_dut/S0/S3                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_156
+alu_dut/S0/S30                        5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_129
+alu_dut/S0/S31                        3.1920      0.0      3.1920      0.0000  0.0000  full_subtractor_128
+alu_dut/S0/S4                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_155
+alu_dut/S0/S5                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_154
+alu_dut/S0/S6                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_153
+alu_dut/S0/S7                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_152
+alu_dut/S0/S8                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_151
+alu_dut/S0/S9                         5.3200      0.0      5.3200      0.0000  0.0000  full_subtractor_150
+alu_dut/SLL0                        541.0440      1.6    541.0440      0.0000  0.0000  SLL_32bit
+alu_dut/SLT0                         86.9820      0.3      3.1920      0.0000  0.0000  SLT_32bit_0
+alu_dut/SLT0/dut                     83.7900      0.2      0.0000      0.0000  0.0000  subtractor_32bit_1
+alu_dut/SLT0/dut/S0                   1.3300      0.0      1.3300      0.0000  0.0000  full_subtractor_63
+alu_dut/SLT0/dut/S1                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_62
+alu_dut/SLT0/dut/S10                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_53
+alu_dut/SLT0/dut/S11                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_52
+alu_dut/SLT0/dut/S12                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_51
+alu_dut/SLT0/dut/S13                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_50
+alu_dut/SLT0/dut/S14                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_49
+alu_dut/SLT0/dut/S15                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_48
+alu_dut/SLT0/dut/S16                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_47
+alu_dut/SLT0/dut/S17                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_46
+alu_dut/SLT0/dut/S18                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_45
+alu_dut/SLT0/dut/S19                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_44
+alu_dut/SLT0/dut/S2                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_61
+alu_dut/SLT0/dut/S20                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_43
+alu_dut/SLT0/dut/S21                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_42
+alu_dut/SLT0/dut/S22                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_41
+alu_dut/SLT0/dut/S23                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_40
+alu_dut/SLT0/dut/S24                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_39
+alu_dut/SLT0/dut/S25                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_38
+alu_dut/SLT0/dut/S26                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_37
+alu_dut/SLT0/dut/S27                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_36
+alu_dut/SLT0/dut/S28                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_35
+alu_dut/SLT0/dut/S29                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_34
+alu_dut/SLT0/dut/S3                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_60
+alu_dut/SLT0/dut/S30                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_33
+alu_dut/SLT0/dut/S31                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_32
+alu_dut/SLT0/dut/S4                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_59
+alu_dut/SLT0/dut/S5                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_58
+alu_dut/SLT0/dut/S6                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_57
+alu_dut/SLT0/dut/S7                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_56
+alu_dut/SLT0/dut/S8                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_55
+alu_dut/SLT0/dut/S9                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_54
+alu_dut/SLTU0                        83.7900      0.2      0.0000      0.0000  0.0000  SLTU_32bit_0
+alu_dut/SLTU0/dut                    83.7900      0.2      0.0000      0.0000  0.0000  subtractor_32bit_0
+alu_dut/SLTU0/dut/S0                  1.3300      0.0      1.3300      0.0000  0.0000  full_subtractor_31
+alu_dut/SLTU0/dut/S1                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_30
+alu_dut/SLTU0/dut/S10                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_21
+alu_dut/SLTU0/dut/S11                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_20
+alu_dut/SLTU0/dut/S12                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_19
+alu_dut/SLTU0/dut/S13                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_18
+alu_dut/SLTU0/dut/S14                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_17
+alu_dut/SLTU0/dut/S15                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_16
+alu_dut/SLTU0/dut/S16                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_15
+alu_dut/SLTU0/dut/S17                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_14
+alu_dut/SLTU0/dut/S18                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_13
+alu_dut/SLTU0/dut/S19                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_12
+alu_dut/SLTU0/dut/S2                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_29
+alu_dut/SLTU0/dut/S20                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_11
+alu_dut/SLTU0/dut/S21                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_10
+alu_dut/SLTU0/dut/S22                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_9
+alu_dut/SLTU0/dut/S23                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_8
+alu_dut/SLTU0/dut/S24                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_7
+alu_dut/SLTU0/dut/S25                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_6
+alu_dut/SLTU0/dut/S26                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_5
+alu_dut/SLTU0/dut/S27                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_4
+alu_dut/SLTU0/dut/S28                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_3
+alu_dut/SLTU0/dut/S29                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_2
+alu_dut/SLTU0/dut/S3                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_28
+alu_dut/SLTU0/dut/S30                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_1
+alu_dut/SLTU0/dut/S31                 2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_0
+alu_dut/SLTU0/dut/S4                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_27
+alu_dut/SLTU0/dut/S5                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_26
+alu_dut/SLTU0/dut/S6                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_25
+alu_dut/SLTU0/dut/S7                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_24
+alu_dut/SLTU0/dut/S8                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_23
+alu_dut/SLTU0/dut/S9                  2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_22
+alu_dut/SRA0                        278.5020      0.8    278.5020      0.0000  0.0000  SRA_32bit
+alu_dut/SRL0                        262.2760      0.8    262.2760      0.0000  0.0000  SRL_32bit
+alu_dut/X0                           51.0720      0.1     51.0720      0.0000  0.0000  xor_32bit
+branch                            15705.4385     45.3   6141.9401   9490.8803  0.0000  br_predict
+branch/dut0                          50.8060      0.1     13.5660     37.2400  0.0000  GHR
+branch/dut1                           4.2560      0.0      4.2560      0.0000  0.0000  two_bit_predictor_3
+branch/dut2                           5.8520      0.0      5.8520      0.0000  0.0000  two_bit_predictor_2
+branch/dut3                           5.8520      0.0      5.8520      0.0000  0.0000  two_bit_predictor_1
+branch/dut4                           5.8520      0.0      5.8520      0.0000  0.0000  two_bit_predictor_0
+dut1                                 50.0080      0.1     45.7520      4.2560  0.0000  control_ID
+fd_dut                               95.7600      0.3     95.7600      0.0000  0.0000  Forwarding
+mem_fwd                              61.1800      0.2     61.1800      0.0000  0.0000  mux2_1_0
+pc4                                  79.0020      0.2      0.0000      0.0000  0.0000  PC_plus_4
+pc4/dut                              79.0020      0.2      0.0000      0.0000  0.0000  adder_32bit_1
+pc4/dut/A0                            0.7980      0.0      0.7980      0.0000  0.0000  full_adder_63
+pc4/dut/A1                            0.7980      0.0      0.7980      0.0000  0.0000  full_adder_62
+pc4/dut/A10                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_53
+pc4/dut/A11                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_52
+pc4/dut/A12                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_51
+pc4/dut/A13                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_50
+pc4/dut/A14                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_49
+pc4/dut/A15                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_48
+pc4/dut/A16                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_47
+pc4/dut/A17                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_46
+pc4/dut/A18                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_45
+pc4/dut/A19                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_44
+pc4/dut/A2                            1.3300      0.0      1.3300      0.0000  0.0000  full_adder_61
+pc4/dut/A20                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_43
+pc4/dut/A21                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_42
+pc4/dut/A22                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_41
+pc4/dut/A23                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_40
+pc4/dut/A24                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_39
+pc4/dut/A25                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_38
+pc4/dut/A26                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_37
+pc4/dut/A27                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_36
+pc4/dut/A28                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_35
+pc4/dut/A29                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_34
+pc4/dut/A3                            2.6600      0.0      2.6600      0.0000  0.0000  full_adder_60
+pc4/dut/A30                           2.6600      0.0      2.6600      0.0000  0.0000  full_adder_33
+pc4/dut/A31                           1.5960      0.0      1.5960      0.0000  0.0000  full_adder_32
+pc4/dut/A4                            2.6600      0.0      2.6600      0.0000  0.0000  full_adder_59
+pc4/dut/A5                            2.6600      0.0      2.6600      0.0000  0.0000  full_adder_58
+pc4/dut/A6                            2.6600      0.0      2.6600      0.0000  0.0000  full_adder_57
+pc4/dut/A7                            2.6600      0.0      2.6600      0.0000  0.0000  full_adder_56
+pc4/dut/A8                            2.6600      0.0      2.6600      0.0000  0.0000  full_adder_55
+pc4/dut/A9                            2.6600      0.0      2.6600      0.0000  0.0000  full_adder_54
+pc_dut                              232.2180      0.7     61.9780    170.2400  0.0000  pc_IF
+pc_sel                              105.0700      0.3    105.0700      0.0000  0.0000  mux4_1_5
+pc_sel_tk                            60.1160      0.2     60.1160      0.0000  0.0000  mux2_1_4
+rs1_brc                              90.7060      0.3     90.7060      0.0000  0.0000  mux4_1_4
+rs1_data                             61.1800      0.2     61.1800      0.0000  0.0000  mux2_1_3
+rs2_brc                              90.7060      0.3     90.7060      0.0000  0.0000  mux4_1_3
+rs2_data                             61.1800      0.2     61.1800      0.0000  0.0000  mux2_1_2
+sel3                                 34.8460      0.1     34.8460      0.0000  0.0000  mux2_1_1
+sela                                119.7000      0.3    119.7000      0.0000  0.0000  mux4_1_2
+selb                                119.7000      0.3    119.7000      0.0000  0.0000  mux4_1_1
+u_brc                               243.1240      0.7     72.3520      0.0000  0.0000  brc
+u_brc/SLT0                           86.9820      0.3      3.1920      0.0000  0.0000  SLT_32bit_1
+u_brc/SLT0/dut                       83.7900      0.2      0.0000      0.0000  0.0000  subtractor_32bit_3
+u_brc/SLT0/dut/S0                     1.3300      0.0      1.3300      0.0000  0.0000  full_subtractor_127
+u_brc/SLT0/dut/S1                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_126
+u_brc/SLT0/dut/S10                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_117
+u_brc/SLT0/dut/S11                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_116
+u_brc/SLT0/dut/S12                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_115
+u_brc/SLT0/dut/S13                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_114
+u_brc/SLT0/dut/S14                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_113
+u_brc/SLT0/dut/S15                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_112
+u_brc/SLT0/dut/S16                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_111
+u_brc/SLT0/dut/S17                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_110
+u_brc/SLT0/dut/S18                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_109
+u_brc/SLT0/dut/S19                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_108
+u_brc/SLT0/dut/S2                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_125
+u_brc/SLT0/dut/S20                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_107
+u_brc/SLT0/dut/S21                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_106
+u_brc/SLT0/dut/S22                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_105
+u_brc/SLT0/dut/S23                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_104
+u_brc/SLT0/dut/S24                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_103
+u_brc/SLT0/dut/S25                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_102
+u_brc/SLT0/dut/S26                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_101
+u_brc/SLT0/dut/S27                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_100
+u_brc/SLT0/dut/S28                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_99
+u_brc/SLT0/dut/S29                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_98
+u_brc/SLT0/dut/S3                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_124
+u_brc/SLT0/dut/S30                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_97
+u_brc/SLT0/dut/S31                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_96
+u_brc/SLT0/dut/S4                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_123
+u_brc/SLT0/dut/S5                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_122
+u_brc/SLT0/dut/S6                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_121
+u_brc/SLT0/dut/S7                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_120
+u_brc/SLT0/dut/S8                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_119
+u_brc/SLT0/dut/S9                     2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_118
+u_brc/SLTU0                          83.7900      0.2      0.0000      0.0000  0.0000  SLTU_32bit_1
+u_brc/SLTU0/dut                      83.7900      0.2      0.0000      0.0000  0.0000  subtractor_32bit_2
+u_brc/SLTU0/dut/S0                    1.3300      0.0      1.3300      0.0000  0.0000  full_subtractor_95
+u_brc/SLTU0/dut/S1                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_94
+u_brc/SLTU0/dut/S10                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_85
+u_brc/SLTU0/dut/S11                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_84
+u_brc/SLTU0/dut/S12                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_83
+u_brc/SLTU0/dut/S13                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_82
+u_brc/SLTU0/dut/S14                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_81
+u_brc/SLTU0/dut/S15                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_80
+u_brc/SLTU0/dut/S16                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_79
+u_brc/SLTU0/dut/S17                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_78
+u_brc/SLTU0/dut/S18                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_77
+u_brc/SLTU0/dut/S19                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_76
+u_brc/SLTU0/dut/S2                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_93
+u_brc/SLTU0/dut/S20                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_75
+u_brc/SLTU0/dut/S21                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_74
+u_brc/SLTU0/dut/S22                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_73
+u_brc/SLTU0/dut/S23                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_72
+u_brc/SLTU0/dut/S24                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_71
+u_brc/SLTU0/dut/S25                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_70
+u_brc/SLTU0/dut/S26                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_69
+u_brc/SLTU0/dut/S27                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_68
+u_brc/SLTU0/dut/S28                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_67
+u_brc/SLTU0/dut/S29                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_66
+u_brc/SLTU0/dut/S3                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_92
+u_brc/SLTU0/dut/S30                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_65
+u_brc/SLTU0/dut/S31                   2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_64
+u_brc/SLTU0/dut/S4                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_91
+u_brc/SLTU0/dut/S5                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_90
+u_brc/SLTU0/dut/S6                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_89
+u_brc/SLTU0/dut/S7                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_88
+u_brc/SLTU0/dut/S8                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_87
+u_brc/SLTU0/dut/S9                    2.6600      0.0      2.6600      0.0000  0.0000  full_subtractor_86
+u_immgen                             65.1700      0.2     65.1700      0.0000  0.0000  immgen
+u_lsu                              1969.9960      5.7    158.8020    170.2400  0.0000  lsu
+u_lsu/u_input_buf                   273.7140      0.8    103.4740    170.2400  0.0000  input_buf
+u_lsu/u_output_buf                 1367.2400      3.9    516.0400    851.2000  0.0000  output_buf
+u_mux4_1                             90.7060      0.3     90.7060      0.0000  0.0000  mux4_1_0
+u_regfile                          9920.7363     28.6   4473.0561   5447.6802  0.0000  regfile
+--------------------------------  ----------  -------  ----------  ----------  ------  -------------------
+Total                                                  15426.4043  19220.0966  0.0000
+
+1

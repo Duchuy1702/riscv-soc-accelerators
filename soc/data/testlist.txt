@@ -1,0 +1,7 @@
+t0_8x8_blur
+t1_8x8_sharpen
+t2_8x8_edge_pat
+t3_16x16_sharpen
+t4_16x16_sobelx
+t5_16x16_negmax
+t6_12x10_extreme

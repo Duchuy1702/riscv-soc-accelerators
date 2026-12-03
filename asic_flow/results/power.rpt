@@ -1,0 +1,53 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : cpu_core
+Version: L-2016.03-SP1
+Date   : Wed Nov 11 00:09:11 2026
+****************************************
+
+
+Library(s) Used:
+
+    NangateOpenCellLibrary_typ (File: /home/hoangtrang/Desktop/icc_lab/logical_lib/NangateOpenCellLibrary_typical.db)
+
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary_typ
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+cpu_core               5K_hvratio_1_1    NangateOpenCellLibrary_typ
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+  Cell Internal Power  =   3.1426 mW   (95%)
+  Net Switching Power  = 179.3783 uW    (5%)
+                         ---------
+Total Dynamic Power    =   3.3219 mW  (100%)
+
+Cell Leakage Power     = 636.2327 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
+register       3.0930e+03           15.1308        2.8841e+05        3.3965e+03  (  85.81%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational     49.5884          164.2469        3.4783e+05          561.6628  (  14.19%)
+--------------------------------------------------------------------------------------------------
+Total          3.1426e+03 uW       179.3777 uW     6.3623e+05 nW     3.9582e+03 uW
+1

@@ -1,0 +1,11 @@
+soc/sim/work/
+soc/sim/*.log
+soc/sim/*.wlf
+soc/sim/transcript
+soc/sim/run_test.v
+soc/sim/modelsim.ini
+soc/results/
+asic_flow/*/out/
+asic_flow/*/rpt/
+asic_flow/*/*.log
+asic_flow/icc/*.mw/
