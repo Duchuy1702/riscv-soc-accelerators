@@ -2,7 +2,10 @@
 
 SystemVerilog SoC built around a 5-stage pipelined RV32I CPU, with a 3x3 convolution accelerator,
 an 8x8 systolic-array matrix accelerator, an AXI4 DMA engine, a 64-bit timer and an interrupt
-controller. The CPU core was also taken through a Synopsys ASIC flow on the Nangate 45 nm library.
+controller. The CPU core was also taken from RTL to a routed layout and GDSII with Synopsys Design Compiler
+and IC Compiler on the Nangate 45 nm library.
+
+![Routed layout](docs/images/layout_routed.png)
 
 ## Architecture
 
@@ -33,6 +36,17 @@ controller. The CPU core was also taken through a Synopsys ASIC flow on the Nang
 | Timer | 64-bit counter with compare and interrupt |
 | IRQ CSR | EPC, MIE, MTVEC, MIP (DMA, conv, matrix, timer) |
 
+### CPU pipeline with TAGE branch predictor
+
+![CPU pipeline](docs/images/cpu_pipeline_tage.png)
+
+### Matrix accelerator
+
+Each processing element of the 8x8 output-stationary array is built around this multiplier and
+accumulates into a 32-bit register; A flows along rows and B along columns.
+
+![PE multiplier](docs/images/pe_multiplier.png)
+
 ### Convolution accelerator
 
 ![Conv datapath](docs/images/conv_datapath.png)
@@ -62,7 +76,7 @@ soc/testcase/   test configurations
 soc/sw/         RISC-V assembly programs and hex images
 soc/data, ref/  input data, golden outputs
 soc/sim/        ModelSim makefile and file lists
-asic_flow/      Synopsys flow for the CPU core (DC, Formality, ICC, PrimeTime)
+asic_flow/      Synopsys flow for the CPU core (Design Compiler, IC Compiler)
 ```
 
 ## Simulation (ModelSim)
@@ -96,20 +110,31 @@ compared against golden data). ISA test on the pipelined CPU: 6043 cycles, 5382 
 ## ASIC flow for the CPU core
 
 Top: `cpu_core` (pipelined CPU with instruction and data memories outside the core, smaller branch
-predictor tables for synthesis). Library: Nangate 45 nm Open Cell Library.
+predictor tables for synthesis). Library: Nangate 45 nm Open Cell Library. Tools: Synopsys L-2016.03-SP1.
+Scripts are in `asic_flow/` (`setup.tcl` and `constraints.tcl` are shared by both steps).
 
-Flow: Design Compiler synthesis, Formality equivalence checking, IC Compiler place and route,
-PrimeTime STA. Scripts are in `asic_flow/` (`setup.tcl` and `constraints.tcl` are shared by all steps).
-
-Synthesis results (`asic_flow/results/`):
+### Synthesis (Design Compiler)
 
 | Item | Result |
 |---|---|
 | Clock period | 10 ns (100 MHz) |
-| Setup slack | +4.20 ns (MET), critical path 5.67 ns |
-| Cell area | 34,646 um^2 |
-| Cell count | 16,677 |
+| Setup | WNS 0, TNS 0, 0 violating paths; critical path 5.67 ns, slack +4.20 ns |
+| Hold (ideal clock) | 39 small violations (total 0.02 ns), fixed after CTS |
+| Cell area | 34,646 um^2 (combinational 15,426, sequential 19,220) |
+| Cell count | 16,677 (13,065 combinational, 3,612 sequential), 0 macros |
 | Power | 3.32 mW dynamic, 0.64 mW leakage |
+| Max transition / capacitance violations | 0 / 0 |
+
+![DC QoR](docs/images/dc_qor.png)
+
+### Physical design (IC Compiler)
+
+Floorplan with VDD/VSS power ring and straps, placement, clock tree synthesis (hold fixed with the
+real clock tree), global and detail routing, then DEF and GDSII export. The CEL/netlist consistency
+check passed and the final design has 22,222 nets.
+
+![Layout in IC Compiler](docs/images/layout_icc_window.png)
+![GDSII export](docs/images/icc_gds_export.png)
 
 ## Earlier version on FPGA
 
@@ -119,4 +144,4 @@ The first version of this project used a single-cycle RV32I CPU. GPIO demo of th
 
 ## Tools
 
-ModelSim, Synopsys Design Compiler, Formality, IC Compiler, PrimeTime.
+ModelSim, Quartus (DE2 FPGA), Synopsys Design Compiler, IC Compiler.
