@@ -9,21 +9,7 @@ and IC Compiler on the Nangate 45 nm library.
 
 ## Architecture
 
-```
-            APB (CPU configures IPs)
-   +--------------+---------------+--------------+------------+------------+
-   |              |               |              |            |            |
-+--+-------+  +---v--------+  +---v--------+  +--v-----+  +---v----+  +----v-----+
-| RV32I    |  | Conv 3x3   |  | Matrix 8x8 |  |  DMA   |  | Timer  |  | IRQ CSR  |
-| pipeline |  | accel      |  | systolic   |  |        |  | 64-bit |  |          |
-| TAGE     |  +-----^------+  +--^------^--+  +---+----+  +--------+  +----+-----+
-+----+-----+        |            |      |         | AXI4 master            | irq
-     |              |   AXI s3   | s1   | s2      |                        v (to CPU)
-+----v-------+   +--+------------+------+---------v--+
-| DMEM 4 KiB |<--+  AXI router 1-to-4, DECERR on    |
-| 2 ports    | s0|  unmapped addresses              |
-+------------+   +----------------------------------+
-```
+![SoC block diagram](docs/images/soc_block_diagram.png)
 
 | Block | Description |
 |---|---|
